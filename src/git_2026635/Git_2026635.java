@@ -14,7 +14,8 @@ public class Git_2026635 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        // ask for the name 
+        System.out.println("my name is Giovana and my student number is 2026635");
     }
     
 }
